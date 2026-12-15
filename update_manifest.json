@@ -1,13 +1,14 @@
 {
-  "version": "v14.1.4",
-  "title": "AI 出图终端 v14.1.4 正式版",
-  "published_at": "2026-11-30",
-  "download_url": "https://github.com/gjade3702-cell/ai-image-terminal-releases/releases/download/v14.1.4/AI-Image-Terminal-Web-Preview.exe",
-  "sha256": "e72e0c4197ecca87ab50848a94ae2e0d2c04dc3243eb1dd1f9c9078d9bfbf4eb",
-  "size": 89882145,
+  "version": "v14.1.5",
+  "title": "AI 出图终端 v14.1.5 正式版",
+  "published_at": "2026-12-15",
+  "download_url": "https://github.com/gjade3702-cell/ai-image-terminal-releases/releases/download/v14.1.5/AI-Image-Terminal-Web-Preview.exe",
+  "sha256": "f05f60f7f927111bd107a85d3b595e000e76fb2f23886a21098f363c6aa3c9d2",
+  "size": 89881695,
   "notes": [
-    "MCP v1.3.0 新增 AI 中台的 GPT Image 2、GPT Image 2.5、GPT Image 2.5 Flare、GPT Image 2.5 Sunburst 和 GPT Image 1.5 免费入口，均支持文生图和图生图。",
-    "MCP 模型目录显示免费标记和画面比例。有参考图时使用所选模型的图生图模式，每张图独立处理。使用 AI 中台仍需配置自己的 API Key。",
-    "MCP v1.3.0 默认查询和调用 AI 中台。要使用 Image Lab，请指定 `channel=image-lab`。"
+    "素材工具箱已上线，支持图片生成、批量翻译、视频处理和 AI 配音。",
+    "可直接下载素材工具箱，首次使用请在公司中台领取使用 Key。",
+    "https://github.com/gjade3702-cell/VideoTail-releases/releases/latest",
+    "「立即更新」只更新出图终端，并在「检查更新」中增加下载入口。你可以继续使用出图终端，原有配置和作品不变。"
   ]
 }
